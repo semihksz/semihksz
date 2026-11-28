@@ -62,6 +62,17 @@ Backend tarafında **Service / Repository** katmanlarıyla test edilebilir siste
 
 ## 🚀 Öne Çıkan Projeler
 
+### 🔔 go-notify-service — Gerçek zamanlı bildirim servisi
+
+Go ile yazılmış, birden fazla sunucuya yatay ölçeklenen bildirim servisi. Bildirim PostgreSQL'e kaydedilir, Redis Pub/Sub ile tüm sunuculara dağıtılır ve **Server-Sent Events** ile kullanıcıya anında iletilir.
+
+- Kopan bağlantılar `Last-Event-ID` ile kaldığı yerden devam eder; hiçbir bildirim kaybolmaz
+- Yavaş istemciler diğerlerini yavaşlatmadan ayrıştırılır
+- JWT ile iki rollü yetkilendirme, graceful shutdown, readiness kontrolleri
+- Docker Compose ile iki sunuculu canlı demo, Helm chart, GitHub Actions CI
+
+[![Repo](https://img.shields.io/badge/İncele-go--notify--service-0ea5e9?style=for-the-badge&logo=github)](https://github.com/semihksz/go-notify-service)
+
 ### 🧮 ToolLarder — İki dilli SaaS araç kutusu
 
 Matematik, sağlık, finans, tarih/saat ve geliştirici araçlarını kategori bazlı tek bir arayüzde toplayan, **TR/EN** çalışan bir SaaS ürünü. Kodun tamamı ticari olduğu için mimarisini seçilmiş iki modülle herkese açık bir vitrin reposunda paylaştım.
