@@ -1,17 +1,17 @@
 <div align="center">
 
 <h1>Semih Öksüz</h1>
-<h3>Full-Stack Developer · Laravel & React · Backend Mimarisi</h3>
-<p><em>Ölçeklenebilir, test edilebilir ve sürdürülebilir sistemler tasarlıyorum.</em></p>
+<h3>Full Stack Developer · Go, Laravel & React/Next.js · Docker/Kubernetes</h3>
+<p><em>Uçtan uca web uygulamaları geliştiriyor, canlıya çıkışa kadar sahipleniyorum.</em></p>
 
 <a href="https://semihoksuz.com/"><img src="https://img.shields.io/badge/Portfolio-semihoksuz.com-0ea5e9?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
 <a href="https://www.linkedin.com/in/semih-oksuz/"><img src="https://img.shields.io/badge/LinkedIn-Semih%20%C3%96ks%C3%BCz-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="mailto:oksuzsemih@hotmail.com"><img src="https://img.shields.io/badge/E--posta-oksuzsemih@hotmail.com-1e3a8a?style=for-the-badge&logo=gmail&logoColor=white" alt="Mail" /></a>
+<a href="mailto:semihoksuz06@gmail.com"><img src="https://img.shields.io/badge/E--posta-semihoksuz06@gmail.com-1e3a8a?style=for-the-badge&logo=gmail&logoColor=white" alt="Mail" /></a>
 
 <br/>
 
 ![Konum](https://img.shields.io/badge/📍_Ankara,_Türkiye-0f172a?style=flat-square)
-![Deneyim](https://img.shields.io/badge/💼_4_yıl_deneyim-0f172a?style=flat-square)
+![Deneyim](https://img.shields.io/badge/💼_3+_yıl_deneyim-0f172a?style=flat-square)
 ![Projeler](https://img.shields.io/badge/🚀_20+_tamamlanan_proje-0f172a?style=flat-square)
 ![Durum](https://img.shields.io/badge/🟢_Yeni_fırsatlara_açık-16a34a?style=flat-square)
 
@@ -21,20 +21,20 @@
 
 ## 👨‍💻 Hakkımda
 
-4 yıldır Laravel/PHP ve React ekosisteminde ürün geliştiriyorum. Proje ihtiyacına göre MERN stack ile de üretim yapıyorum. Backend tarafında **Interface / Service / Repository** katmanlarıyla ölçeklenebilir ve test edilebilir sistemler kurmaya odaklanıyorum; frontend tarafında **Next.js + TypeScript** ile hızlı, SEO uyumlu, erişilebilir arayüzler çıkarıyorum.
+3+ yıllık deneyime sahip bir Full Stack Developer olarak **Go, PHP/Laravel, Node.js, React ve Next.js** ile uçtan uca web uygulamaları geliştiriyorum. Son rolümde geliştirici ekibe teknik liderlik yaparak planlama, kod inceleme, CI/CD ve **Docker/Kubernetes** ile canlıya çıkış süreçlerini yönettim.
 
-Şu an **.NET** ve **Java** üzerinde derinleşiyor, mikroservis mimarisine geçişi hem öğrenerek hem de üreterek ilerletiyorum.
+Backend tarafında **Service / Repository** katmanlarıyla test edilebilir sistemler kurmaya, REST API tasarımına ve **LLM entegrasyonlarına** odaklanıyorum; frontend tarafında **Next.js + TypeScript** ile hızlı, SEO uyumlu ve erişilebilir arayüzler geliştiriyorum.
 
 ## 🎯 Odak Alanlarım
 
 | | |
 |---|---|
-| 🏗️ **Backend Mimarisi** | Katmanlı yapı, SOLID, bağımlılıkların tersine çevrilmesi, temiz domain sınırları |
-| ⚡ **Performans** | Laravel Octane (Swoole), Redis cache/queue, Meilisearch ile arama |
-| 🧪 **Test Odaklı Geliştirme** | Pest / PHPUnit ile TDD (Red → Green → Refactor), Vitest, Playwright |
-| 🔌 **Gerçek Zamanlı Sistemler** | Laravel Reverb ile WebSocket tabanlı bildirim ve canlı veri akışı |
-| 🐳 **DevOps** | Docker network yapıları, Nginx API Gateway, GitHub Actions ile CI/CD |
-| 🤖 **Yapay Zeka Entegrasyonu** | Ürünlere LLM tabanlı özellikler entegre etme |
+| 🏗️ **Backend Mimarisi** | Go ve Laravel ile katmanlı yapı, SOLID, REST API ve gRPC tasarımı |
+| ☸️ **DevOps** | Docker, Kubernetes, Helm, GitHub Actions ile CI/CD, Nginx, Cloudflare |
+| 🔌 **Gerçek Zamanlı Sistemler** | WebSocket, SSE tabanlı bildirimler, WebRTC ile görüntülü görüşme |
+| 🧪 **Test** | PHPUnit, Go test, Vitest ve Playwright ile katmanlı test stratejisi |
+| 🤖 **Yapay Zekâ Entegrasyonu** | OpenAI ve Anthropic Claude API ile ürünlere LLM tabanlı özellikler |
+| 👥 **Teknik Liderlik** | Planlama, iş dağılımı, kod inceleme ve canlıya çıkış süreçleri |
 
 ## 🧰 Teknoloji Yığını
 
@@ -42,23 +42,25 @@
 
 **Backend**
 
-<img src="https://skillicons.dev/icons?i=laravel,php,nodejs,dotnet,java&perline=10" alt="backend" />
+<img src="https://skillicons.dev/icons?i=go,php,laravel,nodejs,express&perline=10" alt="backend" />
 
 **Frontend & Mobil**
 
-<img src="https://skillicons.dev/icons?i=react,nextjs,ts,vue,tailwind,bootstrap,html,flutter&perline=10" alt="frontend" />
+<img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,tailwind,html,css&perline=10" alt="frontend" />
 
 **Veritabanı & Altyapı**
 
-<img src="https://skillicons.dev/icons?i=mysql,postgres,redis,mongodb,docker,nginx&perline=10" alt="infra" />
+<img src="https://skillicons.dev/icons?i=postgres,mysql,redis,mongodb,docker,kubernetes,nginx,cloudflare,linux&perline=10" alt="infra" />
 
 **Araçlar**
 
-<img src="https://skillicons.dev/icons?i=git,github,gitlab,githubactions,postman&perline=10" alt="tools" />
+<img src="https://skillicons.dev/icons?i=git,github,githubactions,postman&perline=10" alt="tools" />
 
 </div>
 
-## 🚀 Öne Çıkan Proje
+---
+
+## 🚀 Öne Çıkan Projeler
 
 ### 🧮 ToolLarder — İki dilli SaaS araç kutusu
 
@@ -72,9 +74,25 @@ Matematik, sağlık, finans, tarih/saat ve geliştirici araçlarını kategori b
 
 [![Repo](https://img.shields.io/badge/İncele-toollarder--frontend--showcase-0ea5e9?style=for-the-badge&logo=github)](https://github.com/semihksz/toollarder-frontend-showcase)
 
+### 🛒 YapıMarket — Laravel 12 e-ticaret platformu
+
+Yapı malzemeleri odaklı full stack bir e-ticaret platformu. Ürünün tamamını yayınlamadan sipariş, fiyatlandırma ve katalog alanlarının nasıl tasarlandığını gösteren bir mimari vitrini.
+
+- Kategoriye özel filtreler, SKU üretimi ve vergi/komisyon ayrımlı fiyatlandırma
+- Tutarları sunucuda yeniden hesaplayan, stoğu veritabanı işlemi içinde doğrulayan ödeme adımı
+- Altı durumlu sipariş yaşam döngüsü, PDF fatura ve e-posta bildirimleri
+
+[![Repo](https://img.shields.io/badge/İncele-yapimarket--showcase-0ea5e9?style=for-the-badge&logo=github)](https://github.com/semihksz/yapimarket-showcase)
+
 ### 📦 Diğer Çalışmalar
 
-Üzerinde çalıştığım projelerin çoğu özel repolarda tutuluyor: **Ligaspot**, **Mahjong Rivals**, **MapMate AI**, **DaywiselyAI**, ziyaretçi analitiği ve mikroservis denemeleri. Detaylar için [portfolyoma](https://semihoksuz.com/) göz atabilirsin.
+Üzerinde çalıştığım projelerin çoğu şirket ve müşteri projesi olduğu için özel repolarda tutuluyor:
+
+- **NovisOS:** Go, PostgreSQL, React ve Kubernetes ile geliştirilen koçluk ve mentorluk platformu (WebRTC görüşme, sınav değerlendirme, PayTR ödeme, LLM entegrasyonları).
+- **KVİP İçerik Botu:** İçerikleri yapay zekâ ile sınıflandırıp Google Drive'a arşivleyen Telegram botu.
+- **Sunucu Altyapısı:** Projeleri yalıtılmış ortamlarda yayınlayan; otomatik deploy, geri alma, yedekleme ve izleme özelliklerine sahip ortak platform.
+
+Detaylar için [portfolyoma](https://semihoksuz.com/) göz atabilirsin.
 
 ## 🧭 Mühendislik Prensiplerim
 
@@ -102,6 +120,6 @@ Matematik, sağlık, finans, tarih/saat ve geliştirici araçlarını kategori b
 
 ### 🤝 Birlikte bir şeyler üretelim
 
-Bir proje, iş birliği ya da sohbet için [LinkedIn](https://www.linkedin.com/in/semih-oksuz/) veya [e-posta](mailto:oksuzsemih@hotmail.com) üzerinden ulaşabilirsin.
+Bir proje, iş birliği ya da sohbet için [LinkedIn](https://www.linkedin.com/in/semih-oksuz/) veya [e-posta](mailto:semihoksuz06@gmail.com) üzerinden ulaşabilirsin.
 
 </div>
