@@ -95,13 +95,19 @@ Yapı malzemeleri odaklı full stack bir e-ticaret platformu. Ürünün tamamın
 
 [![Repo](https://img.shields.io/badge/İncele-yapimarket--showcase-0ea5e9?style=for-the-badge&logo=github)](https://github.com/semihksz/yapimarket-showcase)
 
-### 📦 Diğer Çalışmalar
+## 👥 Teknik Lideri Olduğum Projeler
 
-Üzerinde çalıştığım projelerin çoğu şirket ve müşteri projesi olduğu için özel repolarda tutuluyor:
+Şirket ve müşteri projelerinde teknik ekip lideri olarak issue planlama, pull request testi ve staging ile production yayınlarını yürüttüm. Kaynak kodlar özel; her biri için teknolojileri ve geliştirme düzenini anlatan bir vitrin hazırladım.
 
-- **NovisOS:** Go, PostgreSQL, React ve Kubernetes ile geliştirilen koçluk ve mentorluk platformu (WebRTC görüşme, sınav değerlendirme, PayTR ödeme, LLM entegrasyonları).
-- **KVİP İçerik Botu:** İçerikleri yapay zekâ ile sınıflandırıp Google Drive'a arşivleyen Telegram botu.
-- **Sunucu Altyapısı:** Projeleri yalıtılmış ortamlarda yayınlayan; otomatik deploy, geri alma, yedekleme ve izleme özelliklerine sahip ortak platform.
+| Proje | Öne çıkan teknolojiler | Vitrin |
+| --- | --- | --- |
+| 🎓 **Eğitim ve Koçluk Platformu** | Go, React, React Native, LiveKit, Helm | [İncele](https://github.com/semihksz/education-coaching-showcase) |
+| ⏱️ **Personel Mesai Takip Sistemi** | Node.js, MongoDB, React, Expo | [İncele](https://github.com/semihksz/attendance-showcase) |
+| 🧩 **Modüler Kurum Platformu** | Go, PostgreSQL, React, Turborepo, OpenAPI | [İncele](https://github.com/semihksz/modular-platform-showcase) |
+| 📊 **Şube Operasyon Takip Paneli** | Next.js, TypeScript, PostgreSQL, Drizzle | [İncele](https://github.com/semihksz/operations-tracking-showcase) |
+| 🤖 **Sosyal Medya ve İçerik Otomasyonu** | Python, n8n, Claude API, Docker | [İncele](https://github.com/semihksz/social-automation-showcase) |
+
+Sunucu tarafında ayrıca projeleri yalıtılmış ortamlarda yayınlayan; otomatik deploy, geri alma, yedekleme ve izleme sunan ortak bir altyapı geliştirdik.
 
 Detaylar için [portfolyoma](https://semihoksuz.com/) göz atabilirsin.
 
